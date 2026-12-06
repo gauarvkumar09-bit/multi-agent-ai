@@ -1,0 +1,25 @@
+# dependencies
+node_modules/
+
+# environment variables (SABSE IMPORTANT)
+.env
+.env.local
+.env.*.local
+
+# build output
+build/
+dist/
+
+# logs
+*.log
+npm-debug.log*
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+serviceAccountKey.json
+*firebase-adminsdk*.json
+.env
+node_modules/
